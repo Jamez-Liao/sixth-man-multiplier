@@ -1,5 +1,6 @@
 # The Sixth Man Multiplier
 
+**Live Dashboard:** [Open the live app](https://sixth-man-multiplier.streamlit.app)
 Open `dashboard/index.html` for the offline candidate board. It includes the validated aggregate data for private team review. The same page also runs inside Streamlit. From this directory, run `python -m pip install -r requirements.txt` and `python -m streamlit run app.py`.
 
 Team selects the candidate pool and page palette. Focus player or a table row inspects one team spell. Basic Net, Same Four Net and Adjusted Net switch the highlighted column, descending sort, player components, joint interval and exposure table together. Board overview gives an interval summary for the visible candidates. Reset returns to All Teams, Adjusted Net, All Candidates and Bobby Portis.
